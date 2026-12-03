@@ -1,3 +1,32 @@
+'''3. Jogo da Velha
+
+#Elabore um programa que implementa o Jogo da Velha utilizando uma matriz de elementos 3 x 3 para armazenar as jogadas. 
+#Abaixo, é sugerida uma interface no console para interação com o programa.
+
+Jogador X, escolha um espaço.
+9
+
+ 1 | 2 | 3
+---+---+---
+ 4 | 5 | 6
+---+---+---
+ 7 | 8 | X
+
+Jogador O, escolha um espaço.
+3
+
+ 1 | 2 | O
+---+---+---
+ 4 | 5 | 6
+---+---+---
+ 7 | 8 | X
+
+Jogador X, escolha um espaço.
+```[cite: 2]
+
+Jogo da Velha'''
+
+
 tabuleiro = [[" ", " ", " "],
              [" ", " ", " "],
              [" ", " ", " "]]

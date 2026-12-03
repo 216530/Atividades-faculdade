@@ -1,3 +1,24 @@
+'''2. Jogo da Forca
+
+Desenvolva uma aplicação que implemente o Jogo da Forca e que, a 
+cada execução, escolha uma palavra aleatória de uma lista de palavras. O jogador poderá errar 5 vezes antes de ser "enforcado". 
+A lista de palavras pode ser obtida de um arquivo ou Hard-coded. Abaixo, é sugerida uma interface no console para interação com o programa. 
+
+Digite uma letra: A
+-> Você errou pela 1ª vez. Tente de novo!
+
+Digite uma letra: O
+A palavra é: _ _ _ _ O
+
+Digite uma letra: E
+A palavra é: _ E _ _ O
+
+Digite uma letra: S
+-> Você errou pela 2ª vez. Tente de novo!
+'''
+
+
+
 import random
 
 palavras = ["python", "banco", "dados", "sistema", "rede", "teclado", "monitor",

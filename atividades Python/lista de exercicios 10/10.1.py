@@ -1,3 +1,15 @@
+'''1. Jogo Adivinhe o Número
+
+Elabore uma aplicação em Python que implemente um jogo de Adivinhar 
+o Número de 0 a 100 com as seguintes características:
+
+para geração do número oculto, utilizar a biblioteca Random
+o jogador terá um número de chances para acertar o número. 
+Se não conseguir, a aplicação deverá mostrar qual era o número oculto
+a cada jogada, a aplicação deverá informar o número de tentativas restantes e 
+se o número oculto é maior ou menor do o palpite do jogador'''
+
+
 import random
 
 numero = random.randint(0, 100)
